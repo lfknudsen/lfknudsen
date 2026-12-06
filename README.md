@@ -14,10 +14,6 @@ I'm not particularly interested in LLMs, so you can be sure that any questionabl
 If a project is AI-assisted in any capacity, there will be a disclaimer inside or AGENTS.md file.
 
 ### Currently working on:
-![Go icon](go_icon.png)[Gown](https://github.com/lfknudsen/gown):
-Universal download server. Also works as a standalone local command-line programme.\
-Fully functional, but I want to tie it to a message queue with a variable number of worker nodes.
-
 ![Go icon](go_icon.png)[Convoy](https://github.com/lfknudsen/convoy):
 Message queue intended to work with Gown.
 
@@ -33,15 +29,10 @@ Cloud drive akin to Dropbox, Mega, Google Drive, etc. - but better, of course.
 ![Go icon](go_icon.png)[Vauth](https://github.com/lfknudsen/vauth):
 Command-line password manager.
 
-### Desktop applications
-
-![Java icon](java_icon.png)[Regless](https://github.com/lfknudsen/Regless):
-Tool for developing regular expressions built in Java with JavaFX.
-
-![C# icon](cs_icon.png)[FindDuplicateDirs](https://github.com/lfknudsen/FindDuplicateDirs):
-Tool to locate directories with the same name.
-
 ### Server-related programmes (Go, Flutter/Dart)
+![Go icon](go_icon.png)[Gown](https://github.com/lfknudsen/gown):
+Universal download server. Also works as a standalone local command-line programme.\
+Currently working on tying it to a message queue with a variable number of worker nodes.
 
 ![Go icon](go_icon.png)[Plume](https://github.com/lfknudsen/plume):
 File upload server.
@@ -56,6 +47,14 @@ A minimal implementation of the Ricart & Agrawala distributed exclusion algorith
 
 ![Go icon](go_icon.png)[Distributed Replication](https://github.com/lfknudsen/Replication):
 A minimal implementation of an algorithm for distributed database replication.
+
+### Desktop applications
+
+![Java icon](java_icon.png)[Regless](https://github.com/lfknudsen/Regless):
+Tool for developing regular expressions built in Java with JavaFX.
+
+![C# icon](cs_icon.png)[FindDuplicateDirs](https://github.com/lfknudsen/FindDuplicateDirs):
+Tool to locate directories with the same name.
 
 ### CLI Utilities (Go, C, F#, Python, Rust)
 
