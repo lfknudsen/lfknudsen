@@ -179,16 +179,6 @@ I alias this to `ndir`.
 List all of the drives along with their total and remaining space.
 I alias this to `space`.
 
-[Split-On](https://github.com/lfknudsen/pwsh/blob/main/Split-On.ps1):
-Splits a string into an array, removing any empty elements.
-
-[Cut-Prefix](https://github.com/lfknudsen/pwsh/blob/main/Cut-Prefix.ps1),
-[Cut-Suffix](https://github.com/lfknudsen/pwsh/blob/main/Cut-Suffix.ps1):
-For each input, removes the given prefix/suffix.
-
-[Merge](https://github.com/lfknudsen/pwsh/blob/main/Merge.ps1):
-Joins together the input strings, putting the first argument in-between each element.
-
 ## Non-public projects
 
 Some private university projects include:
