@@ -10,7 +10,8 @@ I have compiled a list of some of my public personal projects below, and I hope 
  to your own development process or learning. Do not hesitate to make pull requests or open issues.\
 The colours indicate language.
 
-I'm not particularly interested in LLMs, so you can be sure that any questionable code is my own ;)
+I'm not particularly interested in LLMs, so you can be sure that any questionable code is my own :)\
+If a project is AI-assisted in any capacity, there will be a disclaimer inside or AGENTS.md file.
 
 ### Currently working on:
 ![Go icon](go_icon.png)[Gown](https://github.com/lfknudsen/gown):
@@ -95,9 +96,10 @@ Reference HTTP status codes by searching for the code or name.
 ![Go icon](go_icon.png)[Gaze](https://github.com/lfknudsen/gaze):
 Lists all the video files in the current directory, displaying their resolution, frame-rate, and bit-rate.
 
-![F# icon](fs_icon.png)[Lsf](https://github.com/lfknudsen/lsf):
+![C++ icon](c_icon.png)![rust_icon.png]
+[Lsc](https://github.com/lfknudsen/lsc)/[Lsr](https://github.com/lfknudsen/lsr):
 Lists all the files and sub-directories in the current directory, displaying
-the size of each - even the sub-directories.
+the size of each - even the sub-directories. Lsc is C++, Lsr is Rust.
 
 ![Go icon](go_icon.png)[Optimg](https://github.com/lfknudsen/optimg):
 Batch image optimisation. Resamples exceedingly large files, converts .jpeg to
