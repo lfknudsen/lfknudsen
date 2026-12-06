@@ -114,8 +114,7 @@ List or interactively delete duplicate files.
 #### Image manipulation
 
 ![Python icon](py_icon.png)[Contour](https://github.com/lfknudsen/contour):
-Generate a corner-contour of a 2D image with a transparent background. I used this
-to generate collision boxes for a video-game.
+Generate a corner-contour of a 2D image with a transparent background.
 
 #### Assorted
 
