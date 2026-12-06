@@ -86,7 +86,7 @@ Can also generate multiple at once.
 An alternative to `man`.
 
 ![Go icon](go_icon.png)[Colour](https://github.com/lfknudsen/colour):
-Prints a table of ANSI colour codes.
+Prints a table of terminal colour codes.
 If a number is given, it will display that particular colour code's output.
 
 ![Go icon](go_icon.png)[Status](https://github.com/lfknudsen/status):
