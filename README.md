@@ -24,7 +24,7 @@ Bookmark management app and GraphQL server. Can import bookmarks from your brows
 A personal package manager.
 
 ![Go icon](go_icon.png)[Jade](https://github.com/lfknudsen/jade):
-Cloud drive akin to Dropbox, Mega, Google Drive, etc. - but better, of course.
+Cloud drive akin to Dropbox, Mega, Google Drive, etc. - but better, of course ;)
 
 ![Go icon](go_icon.png)[Vauth](https://github.com/lfknudsen/vauth):
 Command-line password manager.
@@ -40,7 +40,10 @@ Currently working on tying it to a message queue with a variable number of worke
 File upload server.
 
 ![Dart icon](dart_icon.png)[Tiara](https://github.com/lfknudsen/tiara):
-Shared frontend for Gown, Mark, and Plume.
+Cross-platform (web, desktop, mobile) shared frontend for
+[Gown](https://github.com/lfknudsen/gown),
+[Mark](https://github.com/lfknudsen/mark), and
+[Plume](https://github.com/lfknudsen/plume).
 
 #### Stubs
 
