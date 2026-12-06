@@ -102,8 +102,8 @@ Lists all the files and sub-directories in the current directory, displaying
 the size of each - even the sub-directories. Lsc is C++, Lsr is Rust.
 
 ![Go icon](go_icon.png)[Optimg](https://github.com/lfknudsen/optimg):
-Batch image optimisation. Resamples exceedingly large files, converts .jpeg to
-.png, and performs thorough lossless compression.
+Batch image optimisation. Resamples very large files, converts .jpeg to
+.png, and performs lossless compression.
 
 ![Go icon](go_icon.png)[NoTS](https://github.com/lfknudsen/nots):
 **No** **T**railing **S**paces - Removes trailing whitespace from input file(s).
