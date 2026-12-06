@@ -15,7 +15,7 @@ If a project is AI-assisted in any capacity, there will be a disclaimer inside o
 
 ### Currently working on:
 ![Go icon](go_icon.png)[Convoy](https://github.com/lfknudsen/convoy):
-Message queue intended to work with Gown.
+Message queue intended to work with [Gown](https://github.com/lfknudsen/gown).
 
 ![Go icon](go_icon.png)[Mark](https://github.com/lfknudsen/mark):
 Bookmark management app and GraphQL server. Can import bookmarks from your browser.
