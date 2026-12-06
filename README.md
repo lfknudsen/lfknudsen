@@ -108,6 +108,9 @@ Batch image optimisation. Resamples very large files, converts .jpeg to
 ![Go icon](go_icon.png)[NoTS](https://github.com/lfknudsen/nots):
 **No** **T**railing **S**paces - Removes trailing whitespace from input file(s).
 
+![Go icon](go_icon.png)[Dedup-List](https://github.com/lfknudsen/dedup-list):
+Interactively list or delete duplicate files.
+
 #### Image manipulation
 
 ![Python icon](py_icon.png)[Contour](https://github.com/lfknudsen/contour):
