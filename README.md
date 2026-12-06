@@ -29,6 +29,8 @@ Cloud drive akin to Dropbox, Mega, Google Drive, etc. - but better, of course.
 ![Go icon](go_icon.png)[Vauth](https://github.com/lfknudsen/vauth):
 Command-line password manager.
 
+---
+
 ### Server-related programmes (Go, Flutter/Dart)
 ![Go icon](go_icon.png)[Gown](https://github.com/lfknudsen/gown):
 Universal download server. Also works as a standalone local command-line programme.\
