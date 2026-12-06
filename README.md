@@ -115,7 +115,7 @@ List or interactively delete duplicate files.
 #### Image manipulation
 
 ![Python icon](py_icon.png)[Contour](https://github.com/lfknudsen/contour):
-Generate a corner-contour of a 2D image with a transparent background.
+Generate a Godot-compatible corner-contour of a 2D image with a transparent background.
 
 #### Assorted
 
