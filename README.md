@@ -26,9 +26,6 @@ A personal package manager.
 ![Go icon](go_icon.png)[Jade](https://github.com/lfknudsen/jade):
 Cloud drive akin to Dropbox, Mega, Google Drive, etc. - but better, of course ;)
 
-![Go icon](go_icon.png)[Vauth](https://github.com/lfknudsen/vauth):
-Command-line password manager.
-
 ---
 
 ### Server-related programmes (Go, Flutter/Dart)
@@ -39,12 +36,6 @@ Currently working on tying it to a message queue with a variable number of worke
 ![Go icon](go_icon.png)[Plume](https://github.com/lfknudsen/plume):
 File upload server.
 
-![Dart icon](dart_icon.png)[Tiara](https://github.com/lfknudsen/tiara):
-Cross-platform (web, desktop, mobile) shared frontend for
-[Gown](https://github.com/lfknudsen/gown),
-[Mark](https://github.com/lfknudsen/mark), and
-[Plume](https://github.com/lfknudsen/plume).
-
 #### Stubs
 
 ![Go icon](go_icon.png)[Distributed Exclusion](https://github.com/lfknudsen/DistEx):
@@ -54,6 +45,12 @@ A minimal implementation of the Ricart & Agrawala distributed exclusion algorith
 A minimal implementation of an algorithm for distributed database replication.
 
 ### Desktop applications
+
+![Dart icon](dart_icon.png)[Tiara](https://github.com/lfknudsen/tiara):
+Cross-platform (web, desktop, mobile) shared frontend for
+[Gown](https://github.com/lfknudsen/gown),
+[Mark](https://github.com/lfknudsen/mark), and
+[Plume](https://github.com/lfknudsen/plume).
 
 ![Java icon](java_icon.png)[Regless](https://github.com/lfknudsen/Regless):
 Tool for developing regular expressions built in Java with JavaFX.
@@ -121,6 +118,9 @@ List or interactively delete duplicate files.
 Generate a Godot-compatible corner-contour of a 2D image with a transparent background.
 
 #### Assorted
+
+![Go icon](go_icon.png)[Vauth](https://github.com/lfknudsen/vauth):
+Command-line password manager.
 
 ![C icon](c_icon.png)[Conv](https://github.com/lfknudsen/conv):
 Currency, weight, volume, and distance conversion in the command-line.
