@@ -97,8 +97,8 @@ Reference HTTP status codes by searching for the code or name.
 ![Go icon](go_icon.png)[Gaze](https://github.com/lfknudsen/gaze):
 Lists all the video files in the current directory, displaying their resolution, frame-rate, and bit-rate.
 
-![C++ icon](c_icon.png)![Rust icon](rust_icon.png)
-[Lsc](https://github.com/lfknudsen/lsc)/[Lsr](https://github.com/lfknudsen/lsr):
+![C++ icon](c_icon.png)[Lsc](https://github.com/lfknudsen/lsc)/
+![Rust icon](rust_icon.png)[Lsr](https://github.com/lfknudsen/lsr):
 Directory listing which optionally computes and displays the size of files _and_
 subdirectories. Lsc is C++, Lsr is Rust.
 
