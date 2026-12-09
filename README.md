@@ -80,18 +80,6 @@ Easily generate a suitable `.gitignore` file.
 Generate a UUID that is automatically copied to your system clipboard.
 Can also generate multiple at once.
 
-#### Reference tools
-
-![Go icon](go_icon.png)[Explain](https://github.com/lfknudsen/explain):
-An alternative to `man`.
-
-![Go icon](go_icon.png)[Colour](https://github.com/lfknudsen/colour):
-Prints a table of terminal colour codes.
-If a number is given, it will display that particular colour code's output.
-
-![Go icon](go_icon.png)[Status](https://github.com/lfknudsen/status):
-Reference HTTP status codes by searching for the code or name.
-
 #### File management
 
 ![Go icon](go_icon.png)[Gaze](https://github.com/lfknudsen/gaze):
@@ -141,6 +129,18 @@ Get the current Unix timestamp automatically copied to your system clipboard.
 
 ![Go icon](go_icon.png)[Clock/Timer/Stopwatch](https://github.com/lfknudsen/clock):
 Three utilities in the same project: Print the current date and time, set a timer, or start a stopwatch.
+
+#### Reference tools
+
+![Go icon](go_icon.png)[Explain](https://github.com/lfknudsen/explain):
+An alternative to `man`.
+
+![Go icon](go_icon.png)[Colour](https://github.com/lfknudsen/colour):
+Prints a table of terminal colour codes.
+If a number is given, it will display that particular colour code's output.
+
+![Go icon](go_icon.png)[Status](https://github.com/lfknudsen/status):
+Reference HTTP status codes by searching for the code or name.
 
 ### Libraries
 
