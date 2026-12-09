@@ -134,7 +134,7 @@ A command-line Pokédex.
 #### Time-related utilities (Go, Rust)
 
 ![Rust icon](rust_icon.png)[Cal](https://github.com/lfknudsen/cal):
-Print a calendar view of the current month to the terminal.
+Print a calendar view of the current (or any) month to the terminal.
 
 ![Go icon](go_icon.png)[Timestamp](https://github.com/lfknudsen/timestamp):
 Get the current Unix timestamp automatically copied to your system clipboard.
